@@ -15,12 +15,7 @@ fun isPerfectNumber(number: Int): Boolean =
 
 A proper divisor is at most half of the number, so the search can stop there.
 
-```text
-6 = 1 + 2 + 3
-28 = 1 + 2 + 4 + 7 + 14
-496 = 1 + 2 + 4 + 8 + 16 + 31 + 62 + 124 + 248
-8128 = 1 + 2 + 4 + 8 + 16 + 32 + 64 + 127 + 254 + 508 + 1016 + 2032 + 4064
-```
+<img src="docs/screenshots/output.png" width="664" alt="Terminal with the output of ./gradlew -q run">
 
 These are the only perfect numbers up to 10,000. The next one is 33,550,336. The code is in [`Main.kt`](src/main/kotlin/Main.kt).
 
